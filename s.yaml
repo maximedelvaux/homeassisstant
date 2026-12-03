@@ -10,6 +10,8 @@ blueprint:
         device:
           filter:
             - integration: zha
+              manufacturer: eWeLink
+              model: SNZB-01P
           multiple: false
     press_action:
       name: Press Action
