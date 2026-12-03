@@ -8,8 +8,8 @@ blueprint:
       description: The button to configure.
       selector:
         device:
-          manufacturer: SONOFF
-          model: SNZB-01P
+          filter:
+            - integration: zha
           multiple: false
     press_action:
       name: Press Action
